@@ -1,5 +1,5 @@
 {
- "corte": "2026-11-30T05:50:47-05:00",
+ "corte": "2026-11-30T06:00:47-05:00",
  "contiendas": [
   {
    "dignidad": "Prefectura",
@@ -53,14 +53,14 @@
   {
    "dignidad": "Prefectura",
    "territorio": "Guayas",
-   "pct_actas": 89.44,
+   "pct_actas": 89.48,
    "estimado": false,
    "imagen": "graficos/prefectura_guayas.png",
    "candidatos": [
     {
      "nombre": "Andrés Guschmer",
      "sigla": "ADN",
-     "pct": 39.69
+     "pct": 39.68
     },
     {
      "nombre": "Sofía Espín",
@@ -70,7 +70,7 @@
     {
      "nombre": "Juan Carlos González",
      "sigla": "PSC",
-     "pct": 14.7
+     "pct": 14.71
     },
     {
      "nombre": "César Pérez",
@@ -102,24 +102,24 @@
   {
    "dignidad": "Prefectura",
    "territorio": "Manabí",
-   "pct_actas": 87.11,
+   "pct_actas": 87.29,
    "estimado": false,
    "imagen": "graficos/prefectura_manabi.png",
    "candidatos": [
     {
      "nombre": "Marcos Zambrano",
      "sigla": "ADN",
-     "pct": 42.24
+     "pct": 42.25
     },
     {
      "nombre": "Agustín Casanova",
      "sigla": "UPP",
-     "pct": 40.62
+     "pct": 40.6
     },
     {
      "nombre": "Francisco Bravo",
      "sigla": "ABC",
-     "pct": 5.1
+     "pct": 5.11
     },
     {
      "nombre": "Tito Vélez",
