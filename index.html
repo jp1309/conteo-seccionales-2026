@@ -31,10 +31,8 @@
   td.p { text-align:right; font-variant-numeric:tabular-nums; font-weight:600; }
   .sig { color:var(--sub); font-size:.8rem; margin-left:4px; }
   .card img { width:100%; height:auto; border-radius:6px; background:#fff; display:block; }
-  .graf { overflow-x:auto; -webkit-overflow-scrolling:touch; margin:0 -4px; padding:0 4px; }
   .hint { display:none; color:var(--sub); font-size:.8rem; margin:6px 0 0; }
   @media (max-width: 640px) {
-    .graf img { width:720px; max-width:none; }
     .hint { display:block; }
     h1 { font-size:1.35rem; }
   }
@@ -78,7 +76,7 @@ async function cargar() {
       <table>${filas}</table>
       <div class="graf"><a href="${c.imagen}?v=${v}" target="_blank" rel="noopener">
         <img src="${c.imagen}?v=${v}" alt="Gráfico de avance del conteo: ${c.dignidad} de ${c.territorio}" loading="lazy"></a></div>
-      <p class="hint">Desliza el gráfico hacia los lados o tócalo para verlo completo.</p>
+      <p class="hint">Toca el gráfico para verlo en grande.</p>
     </section>`;
   }).join('');
 }
