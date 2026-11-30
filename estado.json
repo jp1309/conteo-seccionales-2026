@@ -1,5 +1,5 @@
 {
- "corte": "2026-11-30T04:05:44-05:00",
+ "corte": "2026-11-30T04:20:53-05:00",
  "contiendas": [
   {
    "dignidad": "Prefectura",
@@ -53,14 +53,14 @@
   {
    "dignidad": "Prefectura",
    "territorio": "Guayas",
-   "pct_actas": 88.87,
+   "pct_actas": 88.94,
    "estimado": false,
    "imagen": "graficos/prefectura_guayas.png",
    "candidatos": [
     {
      "nombre": "Andrés Guschmer",
      "sigla": "ADN",
-     "pct": 39.64
+     "pct": 39.63
     },
     {
      "nombre": "Sofía Espín",
@@ -102,7 +102,7 @@
   {
    "dignidad": "Prefectura",
    "territorio": "Manabí",
-   "pct_actas": 86.03,
+   "pct_actas": 86.25,
    "estimado": false,
    "imagen": "graficos/prefectura_manabi.png",
    "candidatos": [
@@ -114,7 +114,7 @@
     {
      "nombre": "Agustín Casanova",
      "sigla": "UPP",
-     "pct": 40.84
+     "pct": 40.79
     },
     {
      "nombre": "Tito Vélez",
@@ -124,24 +124,24 @@
     {
      "nombre": "Francisco Bravo",
      "sigla": "ABC",
-     "pct": 5.1
+     "pct": 5.09
     },
     {
      "nombre": "Sara Sabando",
      "sigla": "PAK",
-     "pct": 4.07
+     "pct": 4.14
     },
     {
      "nombre": "Carlos Indacochea",
      "sigla": "PID",
-     "pct": 2.67
+     "pct": 2.66
     }
    ]
   },
   {
    "dignidad": "Prefectura",
    "territorio": "Pichincha",
-   "pct_actas": 92.73,
+   "pct_actas": 92.78,
    "estimado": false,
    "imagen": "graficos/prefectura_pichincha.png",
    "candidatos": [
@@ -168,7 +168,7 @@
     {
      "nombre": "Juan Zapata",
      "sigla": "IMP",
-     "pct": 5.72
+     "pct": 5.73
     },
     {
      "nombre": "Jorge Pinto",
@@ -352,14 +352,14 @@
   {
    "dignidad": "Alcaldía",
    "territorio": "Guayaquil",
-   "pct_actas": 92.83,
+   "pct_actas": 92.9,
    "estimado": true,
    "imagen": "graficos/alcaldia_guayaquil.png",
    "candidatos": [
     {
      "nombre": "Cynthia Viteri",
      "sigla": "ADN",
-     "pct": 36.3
+     "pct": 36.31
     },
     {
      "nombre": "Fiorella Icaza",
@@ -445,19 +445,19 @@
   {
    "dignidad": "Alcaldía",
    "territorio": "Quito",
-   "pct_actas": 97.09,
+   "pct_actas": 97.15,
    "estimado": true,
    "imagen": "graficos/alcaldia_quito.png",
    "candidatos": [
     {
      "nombre": "Pabel Muñoz",
      "sigla": "ACI",
-     "pct": 39.87
+     "pct": 39.88
     },
     {
      "nombre": "Harold Burbano",
      "sigla": "ADN",
-     "pct": 21.15
+     "pct": 21.14
     },
     {
      "nombre": "Jorge Yunda",
@@ -467,7 +467,7 @@
     {
      "nombre": "Bernardo Jijón",
      "sigla": "PSP",
-     "pct": 11.42
+     "pct": 11.41
     },
     {
      "nombre": "Wilson Merino",
