@@ -107,6 +107,8 @@ def descargar():
 def escribir_estado(corte):
     """estado.json para la página web: último corte y resumen por contienda."""
     import re
+    sys.path.insert(0, AQUI)
+    from grafico_avance import CORTOS
     filas = list(csv.DictReader(open(DATOS, encoding="utf-8")))
     sig = {(r["dignidad"], r["territorio"], r["candidato"]): r["sigla"]
            for r in csv.DictReader(open(PARTIDOS, encoding="utf-8"))} if os.path.exists(PARTIDOS) else {}
@@ -126,7 +128,7 @@ def escribir_estado(corte):
             "dignidad": dig, "territorio": terr, "pct_actas": x,
             "estimado": dig == "Alcaldía",
             "imagen": f"graficos/{archivo}.png",
-            "candidatos": [{"nombre": n, "sigla": sig.get((dig, terr, n), ""), "pct": p}
+            "candidatos": [{"nombre": CORTOS.get(n, n), "sigla": sig.get((dig, terr, n), ""), "pct": p}
                            for p, n in cands],
         })
     contiendas.sort(key=lambda c: (c["dignidad"] != "Prefectura", c["territorio"]))

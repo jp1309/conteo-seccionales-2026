@@ -23,14 +23,21 @@
   nav a { text-decoration:none; color:var(--txt); border:1px solid var(--line); background:var(--card);
           padding:4px 10px; border-radius:999px; font-size:.85rem; }
   main { max-width:1100px; margin:auto; padding:12px 16px 40px; display:grid; gap:16px; }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .card { min-width:0; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; }
   .card h2 { margin:0; font-size:1.2rem; }
   .meta { color:var(--sub); font-size:.9rem; margin:.2rem 0 .6rem; }
   table { width:100%; border-collapse:collapse; font-size:.95rem; margin-bottom:10px; }
   td { padding:4px 0; border-bottom:1px solid var(--line); }
   td.p { text-align:right; font-variant-numeric:tabular-nums; font-weight:600; }
   .sig { color:var(--sub); font-size:.8rem; margin-left:4px; }
-  .card img { width:100%; height:auto; border-radius:6px; background:#fff; }
+  .card img { width:100%; height:auto; border-radius:6px; background:#fff; display:block; }
+  .graf { overflow-x:auto; -webkit-overflow-scrolling:touch; margin:0 -4px; padding:0 4px; }
+  .hint { display:none; color:var(--sub); font-size:.8rem; margin:6px 0 0; }
+  @media (max-width: 640px) {
+    .graf img { width:720px; max-width:none; }
+    .hint { display:block; }
+    h1 { font-size:1.35rem; }
+  }
   footer { max-width:1100px; margin:auto; padding:0 16px 32px; color:var(--sub); font-size:.85rem; }
 </style>
 </head>
@@ -69,7 +76,9 @@ async function cargar() {
       <h2>${c.dignidad} de ${c.territorio}</h2>
       <p class="meta">${fmt(c.pct_actas)} % de actas${c.estimado ? ' (estimado)' : ''}</p>
       <table>${filas}</table>
-      <img src="${c.imagen}?v=${v}" alt="Gráfico de avance del conteo: ${c.dignidad} de ${c.territorio}" loading="lazy">
+      <div class="graf"><a href="${c.imagen}?v=${v}" target="_blank" rel="noopener">
+        <img src="${c.imagen}?v=${v}" alt="Gráfico de avance del conteo: ${c.dignidad} de ${c.territorio}" loading="lazy"></a></div>
+      <p class="hint">Desliza el gráfico hacia los lados o tócalo para verlo completo.</p>
     </section>`;
   }).join('');
 }

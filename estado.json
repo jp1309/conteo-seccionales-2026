@@ -9,7 +9,7 @@
    "imagen": "graficos/prefectura_azuay.png",
    "candidatos": [
     {
-     "nombre": "Paolo José Carpio Arévalo",
+     "nombre": "Paolo José Carpio",
      "sigla": "ADN",
      "pct": 27.91
     },
@@ -63,17 +63,17 @@
      "pct": 39.7
     },
     {
-     "nombre": "Sofía Espín Reyes",
+     "nombre": "Sofía Espín",
      "sigla": "PSE",
      "pct": 31.33
     },
     {
-     "nombre": "Juan Carlos González Alcívar",
+     "nombre": "Juan Carlos González",
      "sigla": "PSC",
      "pct": 15.24
     },
     {
-     "nombre": "César Pérez Roca",
+     "nombre": "César Pérez",
      "sigla": "DUP",
      "pct": 3.72
     },
@@ -117,12 +117,12 @@
      "pct": 40.04
     },
     {
-     "nombre": "Tito Vélez Palma",
+     "nombre": "Tito Vélez",
      "sigla": "DEC",
      "pct": 5.26
     },
     {
-     "nombre": "Francisco Bravo Macías",
+     "nombre": "Francisco Bravo",
      "sigla": "ABC",
      "pct": 4.9
     },
@@ -240,7 +240,7 @@
      "pct": 2.86
     },
     {
-     "nombre": "Lenin Manotoa Santana",
+     "nombre": "Lenin Manotoa",
      "sigla": "PSE",
      "pct": 1.97
     }
@@ -318,7 +318,7 @@
      "pct": 16.59
     },
     {
-     "nombre": "Marcelo Cabrera Palacios",
+     "nombre": "Marcelo Cabrera",
      "sigla": "EQU",
      "pct": 7.68
     },
@@ -333,7 +333,7 @@
      "pct": 3.93
     },
     {
-     "nombre": "Diana Mera Quito",
+     "nombre": "Diana Mera",
      "sigla": "PAK",
      "pct": 1.74
     },
@@ -362,17 +362,17 @@
      "pct": 36.97
     },
     {
-     "nombre": "Fiorella Icaza Saman",
+     "nombre": "Fiorella Icaza",
      "sigla": "PSE",
      "pct": 35.49
     },
     {
-     "nombre": "Andrés Roche Pesantes",
+     "nombre": "Andrés Roche",
      "sigla": "PSC",
      "pct": 16.18
     },
     {
-     "nombre": "Mónica Luzárraga Salazar",
+     "nombre": "Mónica Luzárraga",
      "sigla": "DUP",
      "pct": 7.07
     },
@@ -406,7 +406,7 @@
    "imagen": "graficos/alcaldia_manta.png",
    "candidatos": [
     {
-     "nombre": "Jaime Estrada Bonilla",
+     "nombre": "Jaime Estrada",
      "sigla": "PRC",
      "pct": 36.29
     },
@@ -431,12 +431,12 @@
      "pct": 8.03
     },
     {
-     "nombre": "Fernando Pico Arteaga",
+     "nombre": "Fernando Pico",
      "sigla": "SMA",
      "pct": 4.6
     },
     {
-     "nombre": "Jorge Cevallos Macías",
+     "nombre": "Jorge Cevallos",
      "sigla": "PLR",
      "pct": 2.34
     }
@@ -475,7 +475,7 @@
      "pct": 4.74
     },
     {
-     "nombre": "Galo Almeida Garzón",
+     "nombre": "Galo Almeida",
      "sigla": "MCD",
      "pct": 4.27
     },
