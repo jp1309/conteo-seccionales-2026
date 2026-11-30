@@ -1,5 +1,5 @@
 {
- "corte": "2026-11-30T03:05:39-05:00",
+ "corte": "2026-11-30T03:20:45-05:00",
  "contiendas": [
   {
    "dignidad": "Prefectura",
@@ -53,7 +53,7 @@
   {
    "dignidad": "Prefectura",
    "territorio": "Guayas",
-   "pct_actas": 86.47,
+   "pct_actas": 86.5,
    "estimado": false,
    "imagen": "graficos/prefectura_guayas.png",
    "candidatos": [
@@ -141,7 +141,7 @@
   {
    "dignidad": "Prefectura",
    "territorio": "Pichincha",
-   "pct_actas": 92.51,
+   "pct_actas": 92.54,
    "estimado": false,
    "imagen": "graficos/prefectura_pichincha.png",
    "candidatos": [
@@ -158,7 +158,7 @@
     {
      "nombre": "Guillermo Churuchumbi",
      "sigla": "PAK",
-     "pct": 9.77
+     "pct": 9.76
     },
     {
      "nombre": "Carla Cevallos",
@@ -168,7 +168,7 @@
     {
      "nombre": "Juan Zapata",
      "sigla": "IMP",
-     "pct": 5.73
+     "pct": 5.72
     },
     {
      "nombre": "Jorge Pinto",
@@ -352,29 +352,29 @@
   {
    "dignidad": "Alcaldía",
    "territorio": "Guayaquil",
-   "pct_actas": 91.06,
+   "pct_actas": 92.66,
    "estimado": true,
    "imagen": "graficos/alcaldia_guayaquil.png",
    "candidatos": [
     {
      "nombre": "Cynthia Viteri",
      "sigla": "ADN",
-     "pct": 36.38
+     "pct": 36.3
     },
     {
      "nombre": "Fiorella Icaza",
      "sigla": "PSE",
-     "pct": 35.88
+     "pct": 35.97
     },
     {
      "nombre": "Andrés Roche",
      "sigla": "PSC",
-     "pct": 16.17
+     "pct": 16.16
     },
     {
      "nombre": "Mónica Luzárraga",
      "sigla": "DUP",
-     "pct": 7.04
+     "pct": 7.03
     },
     {
      "nombre": "Susana Santistevan",
@@ -384,7 +384,7 @@
     {
      "nombre": "Antonio García",
      "sigla": "PSP",
-     "pct": 1.37
+     "pct": 1.38
     },
     {
      "nombre": "Pedro Medina",
@@ -401,19 +401,19 @@
   {
    "dignidad": "Alcaldía",
    "territorio": "Manta",
-   "pct_actas": 96.7,
+   "pct_actas": 96.88,
    "estimado": true,
    "imagen": "graficos/alcaldia_manta.png",
    "candidatos": [
     {
      "nombre": "Jaime Estrada",
      "sigla": "PRC",
-     "pct": 36.48
+     "pct": 36.47
     },
     {
      "nombre": "Josué Suárez",
      "sigla": "CAM",
-     "pct": 18.75
+     "pct": 18.74
     },
     {
      "nombre": "Bosco Vera",
@@ -423,7 +423,7 @@
     {
      "nombre": "Hernán Salcedo",
      "sigla": "ADN",
-     "pct": 12.91
+     "pct": 12.92
     },
     {
      "nombre": "Marciana Valdivieso",
@@ -445,7 +445,7 @@
   {
    "dignidad": "Alcaldía",
    "territorio": "Quito",
-   "pct_actas": 96.91,
+   "pct_actas": 96.97,
    "estimado": true,
    "imagen": "graficos/alcaldia_quito.png",
    "candidatos": [
