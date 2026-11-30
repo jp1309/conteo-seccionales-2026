@@ -71,7 +71,16 @@ PARTIDOS = None  # se define abajo (ruta de partidos.csv)
 
 # Contiendas a seguir aunque todavía no tengan filas en avance.csv
 SEGUIR = [("Prefectura", "Manabí"), ("Alcaldía", "Manta")]
-PARTICIPACION = 0.80  # supuesto (CNE informó participación superior al 80 %)
+PARTICIPACION = 0.80  # supuesto general (CNE informó participación superior al 80 %)
+# Calibrada por cantón para que la estimación coincida con el % oficial de actas
+# publicado en resultados2027.cne.gob.ec (corte 30-nov 11:10).
+PARTICIPACION_CANTON = {
+    "QUITO": 0.80 * 97.55 / 99.51,
+    "GUAYAQUIL": 0.80 * 93.30 / 97.96,
+    "CUENCA": 0.80 * 96.65 / 99.63,
+    "AMBATO": 0.80 * 99.63 / 99.66,
+    "MANTA": 0.80 * 96.88 / 98.75,
+}
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 DATOS = os.path.join(AQUI, "avance.csv")
@@ -172,7 +181,8 @@ def main():
             e = ELECTORES.get(norm(terr))
             if e:
                 emitidos = reg["votos_validos"] + reg["votos_blancos"] + reg["votos_nulos"]
-                pct = min(100.0, round(emitidos / (e * PARTICIPACION) * 100, 2))
+                part = PARTICIPACION_CANTON.get(norm(terr), PARTICIPACION)
+                pct = min(100.0, round(emitidos / (e * part) * 100, 2))
             else:
                 print(f"  ! {terr}: sin electores en ELECTORES, uso % provincial")
         if pct <= ultimo[(dig, terr)]:

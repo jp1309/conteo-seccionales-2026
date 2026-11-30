@@ -158,8 +158,8 @@ def graficar(dignidad, territorio, cands):
              fontsize=10.5, color="#555")
     nota = ("Fuente: CNE Ecuador, resultados preliminares (portal CNE y Primicias). Elecciones seccionales 2026.")
     if dignidad == "Alcaldía":
-        nota += ("\nDesde las 20:10, % de actas del cantón estimado como votos emitidos / "
-                 "(electores × 80 % de participación).")
+        nota += ("\nDesde las 20:10, % de actas del cantón estimado con los votos emitidos, "
+                 "calibrado con el % oficial del CNE (30-nov 11:10).")
     fig.text(0.06, 0.008, nota,
              fontsize=8, color="#888")
 
