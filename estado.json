@@ -1,5 +1,5 @@
 {
- "corte": "2026-11-30T05:05:51-05:00",
+ "corte": "2026-11-30T05:20:44-05:00",
  "contiendas": [
   {
    "dignidad": "Prefectura",
@@ -53,19 +53,19 @@
   {
    "dignidad": "Prefectura",
    "territorio": "Guayas",
-   "pct_actas": 89.25,
+   "pct_actas": 89.29,
    "estimado": false,
    "imagen": "graficos/prefectura_guayas.png",
    "candidatos": [
     {
      "nombre": "Andrés Guschmer",
      "sigla": "ADN",
-     "pct": 39.65
+     "pct": 39.66
     },
     {
      "nombre": "Sofía Espín",
      "sigla": "PSE",
-     "pct": 31.27
+     "pct": 31.26
     },
     {
      "nombre": "Juan Carlos González",
@@ -102,7 +102,7 @@
   {
    "dignidad": "Prefectura",
    "territorio": "Manabí",
-   "pct_actas": 86.47,
+   "pct_actas": 86.82,
    "estimado": false,
    "imagen": "graficos/prefectura_manabi.png",
    "candidatos": [
@@ -114,27 +114,27 @@
     {
      "nombre": "Agustín Casanova",
      "sigla": "UPP",
-     "pct": 40.75
+     "pct": 40.67
     },
     {
      "nombre": "Tito Vélez",
      "sigla": "DEC",
-     "pct": 5.09
+     "pct": 5.08
     },
     {
      "nombre": "Francisco Bravo",
      "sigla": "ABC",
-     "pct": 5.09
+     "pct": 5.08
     },
     {
      "nombre": "Sara Sabando",
      "sigla": "PAK",
-     "pct": 4.2
+     "pct": 4.3
     },
     {
      "nombre": "Carlos Indacochea",
      "sigla": "PID",
-     "pct": 2.66
+     "pct": 2.65
     }
    ]
   },
@@ -445,14 +445,14 @@
   {
    "dignidad": "Alcaldía",
    "territorio": "Quito",
-   "pct_actas": 97.27,
+   "pct_actas": 97.33,
    "estimado": true,
    "imagen": "graficos/alcaldia_quito.png",
    "candidatos": [
     {
      "nombre": "Pabel Muñoz",
      "sigla": "ACI",
-     "pct": 39.88
+     "pct": 39.87
     },
     {
      "nombre": "Harold Burbano",
