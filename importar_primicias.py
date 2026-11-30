@@ -196,6 +196,20 @@ def main():
     if nuevas or "--graficar" in sys.argv:
         subprocess.run([sys.executable, os.path.join(AQUI, "grafico_avance.py")])
     print("Corte de la fuente:", d.get("actualizacion"))
+    if nuevas and "--publicar" in sys.argv:
+        publicar(d.get("actualizacion"))
+
+
+def publicar(corte):
+    """Sube datos y gráficos al repo de GitHub (la página se actualiza sola)."""
+    g = lambda *a: subprocess.run(["git", "-C", AQUI, *a], capture_output=True, text=True)
+    g("add", "-A")
+    if not g("status", "--porcelain").stdout.strip():
+        print("  publicar: sin cambios")
+        return
+    g("commit", "-q", "-m", f"Corte {corte}")
+    r = g("push", "-q", "origin", "main")
+    print("  publicado en GitHub" if r.returncode == 0 else f"  ERROR al publicar: {r.stderr.strip()[:200]}")
 
 
 if __name__ == "__main__":
