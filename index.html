@@ -31,6 +31,21 @@
   td.p { text-align:right; font-variant-numeric:tabular-nums; font-weight:600; }
   .sig { color:var(--sub); font-size:.8rem; margin-left:4px; }
   .card img { width:100%; height:auto; border-radius:6px; background:#fff; display:block; }
+  .graf img { cursor:zoom-in; }
+  #visor { position:fixed; inset:0; z-index:10; background:rgba(0,0,0,.88); display:none;
+           overflow:auto; -webkit-overflow-scrolling:touch; }
+  #visor.abierto { display:flex; align-items:center; justify-content:center; }
+  #visor img { width:100%; max-width:1400px; height:auto; background:#fff; }
+  #cerrar { position:fixed; top:10px; right:10px; z-index:11; width:44px; height:44px;
+            border:0; border-radius:50%; background:#fff; color:#111; font-size:24px;
+            line-height:44px; cursor:pointer; box-shadow:0 2px 8px rgba(0,0,0,.4); }
+  /* celular en vertical: el gráfico se gira 90° para usar todo el alto, sin deslizar */
+  @media (max-width: 640px) and (orientation: portrait) {
+    #visor { overflow:hidden; }
+    #visor img { position:absolute; top:50%; left:50%; max-width:none;
+                 width:min(calc(100vh - 24px), calc(2 * (100vw - 8px)));
+                 transform:translate(-50%, -50%) rotate(90deg); }
+  }
   .hint { display:none; color:var(--sub); font-size:.8rem; margin:6px 0 0; }
   @media (max-width: 640px) {
     .hint { display:block; }
@@ -52,6 +67,10 @@
   En las alcaldías, el % de actas del cantón es estimado (votos emitidos ÷ electores × 80 % de participación).
   Los datos se actualizan aproximadamente cada 15 minutos.
 </footer>
+<div id="visor" role="dialog" aria-label="Gráfico ampliado">
+  <button id="cerrar" aria-label="Cerrar">✕</button>
+  <img alt="">
+</div>
 <script>
 const fmt = n => n.toLocaleString('es-EC', {minimumFractionDigits:2, maximumFractionDigits:2});
 const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-');
@@ -74,14 +93,38 @@ async function cargar() {
       <h2>${c.dignidad} de ${c.territorio}</h2>
       <p class="meta">${fmt(c.pct_actas)} % de actas${c.estimado ? ' (estimado)' : ''}</p>
       <table>${filas}</table>
-      <div class="graf"><a href="${c.imagen}?v=${v}" target="_blank" rel="noopener">
-        <img src="${c.imagen}?v=${v}" alt="Gráfico de avance del conteo: ${c.dignidad} de ${c.territorio}" loading="lazy"></a></div>
-      <p class="hint">Toca el gráfico para verlo en grande.</p>
+      <div class="graf">
+        <img src="${c.imagen}?v=${v}" alt="Gráfico de avance del conteo: ${c.dignidad} de ${c.territorio}" loading="lazy"></div>
+      <p class="hint">Toca el gráfico para verlo en grande (gira el celular) y ciérralo con ✕.</p>
     </section>`;
   }).join('');
 }
+// Visor: el gráfico se amplía encima de la página; se cierra con ✕,
+// tocando el fondo, con Esc o con el botón "atrás" del celular.
+const visor = document.getElementById('visor');
+function abrir(src, alt) {
+  visor.querySelector('img').src = src;
+  visor.querySelector('img').alt = alt;
+  visor.classList.add('abierto');
+  document.body.style.overflow = 'hidden';
+  history.pushState({visor: true}, '');
+}
+function cerrar(desdeHistorial) {
+  if (!visor.classList.contains('abierto')) return;
+  visor.classList.remove('abierto');
+  document.body.style.overflow = '';
+  if (!desdeHistorial && history.state && history.state.visor) history.back();
+}
+document.getElementById('main').addEventListener('click', e => {
+  if (e.target.matches('.graf img')) abrir(e.target.src, e.target.alt);
+});
+document.getElementById('cerrar').addEventListener('click', () => cerrar());
+visor.addEventListener('click', e => { if (e.target === visor) cerrar(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') cerrar(); });
+window.addEventListener('popstate', () => cerrar(true));
+
 cargar();
-setInterval(cargar, 180000);
+setInterval(() => { if (!visor.classList.contains('abierto')) cargar(); }, 180000);
 </script>
 </body>
 </html>
