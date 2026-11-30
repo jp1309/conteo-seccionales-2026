@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avance del conteo · Seccionales 2026</title>
+<meta name="description" content="Seguimiento no oficial del avance del conteo de alcaldías y prefecturas, Ecuador 2026.">
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --txt:#1d1d1f; --sub:#5f6368; --line:#e3e5e8; --acc:#6E328A; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#121316; --card:#1c1d21; --txt:#ececec; --sub:#a0a4aa; --line:#2c2e33; }
+    .card img { filter: brightness(.95); }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt);
+         font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  header { padding:24px 16px 8px; max-width:1100px; margin:auto; }
+  h1 { margin:0; font-size:1.6rem; }
+  .sub { color:var(--sub); margin:.3rem 0 0; }
+  .corte { display:inline-block; margin-top:10px; padding:4px 10px; border-radius:999px;
+           background:var(--acc); color:#fff; font-size:.9rem; font-weight:600; }
+  nav { max-width:1100px; margin:12px auto 0; padding:0 16px; display:flex; flex-wrap:wrap; gap:6px; }
+  nav a { text-decoration:none; color:var(--txt); border:1px solid var(--line); background:var(--card);
+          padding:4px 10px; border-radius:999px; font-size:.85rem; }
+  main { max-width:1100px; margin:auto; padding:12px 16px 40px; display:grid; gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .card h2 { margin:0; font-size:1.2rem; }
+  .meta { color:var(--sub); font-size:.9rem; margin:.2rem 0 .6rem; }
+  table { width:100%; border-collapse:collapse; font-size:.95rem; margin-bottom:10px; }
+  td { padding:4px 0; border-bottom:1px solid var(--line); }
+  td.p { text-align:right; font-variant-numeric:tabular-nums; font-weight:600; }
+  .sig { color:var(--sub); font-size:.8rem; margin-left:4px; }
+  .card img { width:100%; height:auto; border-radius:6px; background:#fff; }
+  footer { max-width:1100px; margin:auto; padding:0 16px 32px; color:var(--sub); font-size:.85rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Avance del conteo · Seccionales 2026</h1>
+  <p class="sub">Porcentaje de votos válidos de cada candidato a medida que avanza el conteo de actas.</p>
+  <span class="corte" id="corte">Cargando…</span>
+</header>
+<nav id="nav"></nav>
+<main id="main"></main>
+<footer>
+  Seguimiento no oficial. Fuente: resultados preliminares del CNE publicados por Primicias.
+  En las alcaldías, el % de actas del cantón es estimado (votos emitidos ÷ electores × 80 % de participación).
+  La página se actualiza sola cada 3 minutos.
+</footer>
+<script>
+const fmt = n => n.toLocaleString('es-EC', {minimumFractionDigits:2, maximumFractionDigits:2});
+const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-');
+
+async function cargar() {
+  let d;
+  try {
+    d = await (await fetch('estado.json?t=' + Date.now(), {cache:'no-store'})).json();
+  } catch (e) { document.getElementById('corte').textContent = 'No se pudo cargar'; return; }
+  const t = new Date(d.corte);
+  document.getElementById('corte').textContent = 'Corte CNE: ' +
+    t.toLocaleString('es-EC', {timeZone:'America/Guayaquil', day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'});
+  const v = Date.parse(d.corte) || Date.now();
+  document.getElementById('nav').innerHTML = d.contiendas.map(c =>
+    `<a href="#${slug(c.dignidad + ' ' + c.territorio)}">${c.dignidad} ${c.territorio}</a>`).join('');
+  document.getElementById('main').innerHTML = d.contiendas.map(c => {
+    const filas = c.candidatos.slice(0, 3).map(k =>
+      `<tr><td>${k.nombre}<span class="sig">${k.sigla ? '(' + k.sigla + ')' : ''}</span></td><td class="p">${fmt(k.pct)} %</td></tr>`).join('');
+    return `<section class="card" id="${slug(c.dignidad + ' ' + c.territorio)}">
+      <h2>${c.dignidad} de ${c.territorio}</h2>
+      <p class="meta">${fmt(c.pct_actas)} % de actas${c.estimado ? ' (estimado)' : ''}</p>
+      <table>${filas}</table>
+      <img src="${c.imagen}?v=${v}" alt="Gráfico de avance del conteo: ${c.dignidad} de ${c.territorio}" loading="lazy">
+    </section>`;
+  }).join('');
+}
+cargar();
+setInterval(cargar, 180000);
+</script>
+</body>
+</html>

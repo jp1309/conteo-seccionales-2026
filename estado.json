@@ -1,0 +1,505 @@
+{
+ "corte": "2026-11-29T21:45:10-05:00",
+ "contiendas": [
+  {
+   "dignidad": "Prefectura",
+   "territorio": "Azuay",
+   "pct_actas": 37.52,
+   "estimado": false,
+   "imagen": "graficos/prefectura_azuay.png",
+   "candidatos": [
+    {
+     "nombre": "Paolo José Carpio Arévalo",
+     "sigla": "ADN",
+     "pct": 27.82
+    },
+    {
+     "nombre": "Consuelo Orellana",
+     "sigla": "LPM",
+     "pct": 26.23
+    },
+    {
+     "nombre": "David López",
+     "sigla": "IGU",
+     "pct": 16.59
+    },
+    {
+     "nombre": "Sebastián Cevallos",
+     "sigla": "UPA",
+     "pct": 15.63
+    },
+    {
+     "nombre": "Ángel Vicente Cartuche",
+     "sigla": "PAK",
+     "pct": 5.62
+    },
+    {
+     "nombre": "Pablo Webster",
+     "sigla": "MNG",
+     "pct": 3.51
+    },
+    {
+     "nombre": "Gustavo Sánchez",
+     "sigla": "AVA",
+     "pct": 3.31
+    },
+    {
+     "nombre": "Gabriela Ochoa",
+     "sigla": "PSC",
+     "pct": 1.28
+    }
+   ]
+  },
+  {
+   "dignidad": "Prefectura",
+   "territorio": "Guayas",
+   "pct_actas": 19.72,
+   "estimado": false,
+   "imagen": "graficos/prefectura_guayas.png",
+   "candidatos": [
+    {
+     "nombre": "Andrés Guschmer",
+     "sigla": "ADN",
+     "pct": 39.7
+    },
+    {
+     "nombre": "Sofía Espín Reyes",
+     "sigla": "PSE",
+     "pct": 31.18
+    },
+    {
+     "nombre": "Juan Carlos González Alcívar",
+     "sigla": "PSC",
+     "pct": 15.37
+    },
+    {
+     "nombre": "César Pérez Roca",
+     "sigla": "DUP",
+     "pct": 3.65
+    },
+    {
+     "nombre": "Renán Borbúa",
+     "sigla": "PSP",
+     "pct": 3.38
+    },
+    {
+     "nombre": "Geraldine Weber",
+     "sigla": "CRE",
+     "pct": 3.21
+    },
+    {
+     "nombre": "Héctor Cali",
+     "sigla": "MFI",
+     "pct": 2.42
+    },
+    {
+     "nombre": "Antonio Orbe",
+     "sigla": "AVA",
+     "pct": 1.08
+    }
+   ]
+  },
+  {
+   "dignidad": "Prefectura",
+   "territorio": "Manabí",
+   "pct_actas": 30.45,
+   "estimado": false,
+   "imagen": "graficos/prefectura_manabi.png",
+   "candidatos": [
+    {
+     "nombre": "Marcos Zambrano",
+     "sigla": "ADN",
+     "pct": 43.15
+    },
+    {
+     "nombre": "Agustín Casanova",
+     "sigla": "UPP",
+     "pct": 40.25
+    },
+    {
+     "nombre": "Tito Vélez Palma",
+     "sigla": "DEC",
+     "pct": 5.31
+    },
+    {
+     "nombre": "Francisco Bravo Macías",
+     "sigla": "ABC",
+     "pct": 4.84
+    },
+    {
+     "nombre": "Sara Sabando",
+     "sigla": "PAK",
+     "pct": 3.92
+    },
+    {
+     "nombre": "Carlos Indacochea",
+     "sigla": "PID",
+     "pct": 2.53
+    }
+   ]
+  },
+  {
+   "dignidad": "Prefectura",
+   "territorio": "Pichincha",
+   "pct_actas": 32.36,
+   "estimado": false,
+   "imagen": "graficos/prefectura_pichincha.png",
+   "candidatos": [
+    {
+     "nombre": "Alexandro Tonello",
+     "sigla": "ACI",
+     "pct": 34.86
+    },
+    {
+     "nombre": "Giovanna Ubidia",
+     "sigla": "ADN",
+     "pct": 32.18
+    },
+    {
+     "nombre": "Guillermo Churuchumbi",
+     "sigla": "PAK",
+     "pct": 8.04
+    },
+    {
+     "nombre": "Carla Cevallos",
+     "sigla": "AVA",
+     "pct": 7.71
+    },
+    {
+     "nombre": "Jorge Pinto",
+     "sigla": "PSP",
+     "pct": 5.71
+    },
+    {
+     "nombre": "Juan Zapata",
+     "sigla": "IMP",
+     "pct": 5.61
+    },
+    {
+     "nombre": "Mishelle Calvache",
+     "sigla": "CRE",
+     "pct": 2.32
+    },
+    {
+     "nombre": "Gema Ormaza",
+     "sigla": "PSC",
+     "pct": 1.55
+    },
+    {
+     "nombre": "Alonso Moreno",
+     "sigla": "PID",
+     "pct": 1.1
+    },
+    {
+     "nombre": "Wilmer Morales",
+     "sigla": "FUT",
+     "pct": 0.92
+    }
+   ]
+  },
+  {
+   "dignidad": "Prefectura",
+   "territorio": "Tungurahua",
+   "pct_actas": 45.04,
+   "estimado": false,
+   "imagen": "graficos/prefectura_tungurahua.png",
+   "candidatos": [
+    {
+     "nombre": "Alejandro Lara",
+     "sigla": "ADN",
+     "pct": 33.48
+    },
+    {
+     "nombre": "Jaime Astudillo",
+     "sigla": "MCA",
+     "pct": 23.87
+    },
+    {
+     "nombre": "Amable Chaluis",
+     "sigla": "UPF",
+     "pct": 17.76
+    },
+    {
+     "nombre": "Telmo Punina",
+     "sigla": "PID",
+     "pct": 9.13
+    },
+    {
+     "nombre": "Danilo Ortiz",
+     "sigla": "FDS",
+     "pct": 7.77
+    },
+    {
+     "nombre": "Fernando Gavilanes",
+     "sigla": "CRE",
+     "pct": 3.18
+    },
+    {
+     "nombre": "David Martínez",
+     "sigla": "MTC",
+     "pct": 2.84
+    },
+    {
+     "nombre": "Lenin Manotoa Santana",
+     "sigla": "PSE",
+     "pct": 1.96
+    }
+   ]
+  },
+  {
+   "dignidad": "Alcaldía",
+   "territorio": "Ambato",
+   "pct_actas": 64.92,
+   "estimado": true,
+   "imagen": "graficos/alcaldia_ambato.png",
+   "candidatos": [
+    {
+     "nombre": "Luis Amoroso",
+     "sigla": "MCA",
+     "pct": 39.51
+    },
+    {
+     "nombre": "Lisette Naranjo",
+     "sigla": "ADN",
+     "pct": 28.27
+    },
+    {
+     "nombre": "Diana Caiza",
+     "sigla": "PAK",
+     "pct": 14.36
+    },
+    {
+     "nombre": "Javier Altamirano",
+     "sigla": "FDS",
+     "pct": 7.12
+    },
+    {
+     "nombre": "Cristian Zúñiga",
+     "sigla": "AVA",
+     "pct": 5.48
+    },
+    {
+     "nombre": "Juan Carlos López",
+     "sigla": "CRE",
+     "pct": 2.49
+    },
+    {
+     "nombre": "Mario Robayo",
+     "sigla": "MTC",
+     "pct": 1.39
+    },
+    {
+     "nombre": "Valeria Salazar",
+     "sigla": "PID",
+     "pct": 1.38
+    }
+   ]
+  },
+  {
+   "dignidad": "Alcaldía",
+   "territorio": "Cuenca",
+   "pct_actas": 40.58,
+   "estimado": true,
+   "imagen": "graficos/alcaldia_cuenca.png",
+   "candidatos": [
+    {
+     "nombre": "Juan Cristóbal Lloret",
+     "sigla": "LPM",
+     "pct": 40.22
+    },
+    {
+     "nombre": "Juan Carlos Vega",
+     "sigla": "ADN",
+     "pct": 21.03
+    },
+    {
+     "nombre": "Yaku Pérez",
+     "sigla": "UPA",
+     "pct": 16.57
+    },
+    {
+     "nombre": "Marcelo Cabrera Palacios",
+     "sigla": "EQU",
+     "pct": 7.67
+    },
+    {
+     "nombre": "Paúl Carrasco",
+     "sigla": "CCV",
+     "pct": 6.13
+    },
+    {
+     "nombre": "Pedro Palacios",
+     "sigla": "MNG",
+     "pct": 3.92
+    },
+    {
+     "nombre": "Diana Mera Quito",
+     "sigla": "PAK",
+     "pct": 1.73
+    },
+    {
+     "nombre": "Juan Pablo Riquetti",
+     "sigla": "PSP",
+     "pct": 1.54
+    },
+    {
+     "nombre": "Leonardo Morales",
+     "sigla": "AVA",
+     "pct": 1.19
+    }
+   ]
+  },
+  {
+   "dignidad": "Alcaldía",
+   "territorio": "Guayaquil",
+   "pct_actas": 23.22,
+   "estimado": true,
+   "imagen": "graficos/alcaldia_guayaquil.png",
+   "candidatos": [
+    {
+     "nombre": "Cynthia Viteri",
+     "sigla": "ADN",
+     "pct": 37.08
+    },
+    {
+     "nombre": "Fiorella Icaza Saman",
+     "sigla": "PSE",
+     "pct": 35.43
+    },
+    {
+     "nombre": "Andrés Roche Pesantes",
+     "sigla": "PSC",
+     "pct": 16.16
+    },
+    {
+     "nombre": "Mónica Luzárraga Salazar",
+     "sigla": "DUP",
+     "pct": 7.07
+    },
+    {
+     "nombre": "Susana Santistevan",
+     "sigla": "CRE",
+     "pct": 1.83
+    },
+    {
+     "nombre": "Antonio García",
+     "sigla": "PSP",
+     "pct": 1.27
+    },
+    {
+     "nombre": "Pedro Medina",
+     "sigla": "MFI",
+     "pct": 0.62
+    },
+    {
+     "nombre": "Héctor Baldeón",
+     "sigla": "AVA",
+     "pct": 0.54
+    }
+   ]
+  },
+  {
+   "dignidad": "Alcaldía",
+   "territorio": "Manta",
+   "pct_actas": 38.57,
+   "estimado": true,
+   "imagen": "graficos/alcaldia_manta.png",
+   "candidatos": [
+    {
+     "nombre": "Jaime Estrada Bonilla",
+     "sigla": "PRC",
+     "pct": 36.55
+    },
+    {
+     "nombre": "Josué Suárez",
+     "sigla": "CAM",
+     "pct": 18.08
+    },
+    {
+     "nombre": "Bosco Vera",
+     "sigla": "PEC",
+     "pct": 16.96
+    },
+    {
+     "nombre": "Hernán Salcedo",
+     "sigla": "ADN",
+     "pct": 13.65
+    },
+    {
+     "nombre": "Marciana Valdivieso",
+     "sigla": "MMC",
+     "pct": 7.9
+    },
+    {
+     "nombre": "Fernando Pico Arteaga",
+     "sigla": "SMA",
+     "pct": 4.57
+    },
+    {
+     "nombre": "Jorge Cevallos Macías",
+     "sigla": "PLR",
+     "pct": 2.3
+    }
+   ]
+  },
+  {
+   "dignidad": "Alcaldía",
+   "territorio": "Quito",
+   "pct_actas": 39.0,
+   "estimado": true,
+   "imagen": "graficos/alcaldia_quito.png",
+   "candidatos": [
+    {
+     "nombre": "Pabel Muñoz",
+     "sigla": "ACI",
+     "pct": 39.32
+    },
+    {
+     "nombre": "Harold Burbano",
+     "sigla": "ADN",
+     "pct": 22.24
+    },
+    {
+     "nombre": "Jorge Yunda",
+     "sigla": "AVA",
+     "pct": 11.73
+    },
+    {
+     "nombre": "Bernardo Jijón",
+     "sigla": "PSP",
+     "pct": 11.27
+    },
+    {
+     "nombre": "Wilson Merino",
+     "sigla": "IMP",
+     "pct": 4.74
+    },
+    {
+     "nombre": "Galo Almeida Garzón",
+     "sigla": "MCD",
+     "pct": 4.21
+    },
+    {
+     "nombre": "Carla Larrea",
+     "sigla": "CRE",
+     "pct": 3.75
+    },
+    {
+     "nombre": "Linda Romero",
+     "sigla": "PSC",
+     "pct": 1.3
+    },
+    {
+     "nombre": "Paúl Desamblanc",
+     "sigla": "FUT",
+     "pct": 0.76
+    },
+    {
+     "nombre": "César Díaz",
+     "sigla": "PID",
+     "pct": 0.68
+    }
+   ]
+  }
+ ]
+}
