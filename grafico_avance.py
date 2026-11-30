@@ -22,16 +22,17 @@ SALIDA = os.path.join(AQUI, "graficos")
 
 # Colores de partido (es.wikipedia, Plantilla:Color político); algunos oscurecidos
 # para que el texto se lea sobre fondo blanco.
+# Se usa el primer partido de la sigla (p. ej. "UP/PSE/TODOS" -> UP).
 COLOR_PARTIDO = {
-    "ADN": "#6E328A",  # morado
-    "PSC": "#D4A900",  # amarillo (#FFD700 oscurecido)
-    "ACI": "#00A3E0",  # celeste correísta (Revolución Ciudadana #00B0F6)
-    "PAK": "#E0189F",  # Pachakutik (#FE2EC8 oscurecido)
-    "PSP": "#006400",  # verde oscuro
-    "AVA": "#2B3FD6",  # azul (#0000FF suavizado)
-    "CRE": "#1B5DA6",  # CREO
-    "PSE": "#AA0000",  # rojo socialista
-    "MCD": "#FF4500",  # naranja
+    "ADN": "#6E328A",     # morado
+    "PSC": "#D4A900",     # amarillo (#FFD700 oscurecido)
+    "UP": "#E8505B",      # Unidad Popular, rojo claro (#FF0000 suavizado)
+    "PSE": "#9B0000",     # rojo socialista oscuro
+    "MUPP": "#E0189F",    # Pachakutik (#FE2EC8 oscurecido)
+    "PSP": "#006400",     # verde oscuro
+    "AVANZA": "#2B3FD6",  # azul
+    "CREO": "#1B5DA6",    # azul CREO
+    "CD": "#FF4500",      # Centro Democrático, naranja
 }
 # Para movimientos sin color de referencia: tonos que no chocan con los anteriores
 PALETA = ["#2a9d8f", "#8c6d3f", "#7f7f7f", "#9aa31a", "#5b7083",
@@ -100,10 +101,14 @@ def graficar(dignidad, territorio, cands):
     xmin = min(p[0] for c in cands for p in cands[c])
     primer = sorted(cands, key=lambda c: next((y for x, y in cands[c] if x == xmin), -1),
                     reverse=True)
-    color, libres = {}, iter(PALETA * 2)
+    color, libres, usados = {}, iter(PALETA * 2), set()
     for c in primer:
-        s = SIGLAS.get((dignidad, territorio, c))
-        color[c] = COLOR_PARTIDO.get(s) or next(libres)
+        s = SIGLAS.get((dignidad, territorio, c)) or ""
+        col = COLOR_PARTIDO.get(s.split("/")[0])
+        if not col or col in usados:  # sin color propio, o ya lo usa otro en esta contienda
+            col = next(libres)
+        color[c] = col
+        usados.add(col)
     for c in orden:
         xs, ys = zip(*cands[c])
         col = color[c]

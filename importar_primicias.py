@@ -69,6 +69,49 @@ SIGLAS = {
 }
 PARTIDOS = None  # se define abajo (ruta de partidos.csv)
 
+# Siglas oficiales tal como las publica el CNE (resultados2027.cne.gob.ec, 30-nov).
+# Tienen prioridad sobre SIGLAS. "SIN SIGLAS" se muestra como número de lista.
+SIGLAS_CNE = {
+    # Prefectura Pichincha / Alcaldía Quito
+    "ALEXANDRO TONELLO": "UP/PSE/TODOS", "PABEL MUNOZ": "UP/PSE/TODOS",
+    "GIOVANNA UBIDIA": "ADN", "HAROLD BURBANO": "ADN", "JORGE PINTO": "PSP",
+    "BERNARDO JIJON": "PSP", "ALONSO MORENO": "PID", "CESAR DIAZ": "PID",
+    "GEMA ORMAZA": "PSC", "LINDA ROMERO": "PSC", "CARLA CEVALLOS": "AVANZA",
+    "JORGE YUNDA": "AVANZA", "GUILLERMO CHURUCHUMBI": "MUPP", "WILMER MORALES": "FUTURO",
+    "PAUL DESAMBLANC": "FUTURO", "MISHELLE CALVACHE": "CREO", "CARLA LARREA": "CREO",
+    "JUAN ZAPATA": "I", "WILSON MERINO": "I", "GALO ALMEIDA GARZON": "CD",
+    # Prefectura Guayas / Alcaldía Guayaquil
+    "ANDRES GUSCHMER": "ADN", "CYNTHIA VITERI": "ADN", "SOFIA ESPIN REYES": "PSE",
+    "FIORELLA ICAZA SAMAN": "PSE", "JUAN CARLOS GONZALEZ ALCIVAR": "PSC",
+    "ANDRES ROCHE PESANTES": "PSC/M.M.G", "CESAR PEREZ ROCA": "UP/MUPP",
+    "MONICA LUZARRAGA SALAZAR": "UP/MUPP", "RENAN BORBUA": "PSP", "ANTONIO GARCIA": "PSP",
+    "HECTOR CALI": "PID/ID/FUTURO", "PEDRO MEDINA": "PID/ID/FUTURO",
+    "ANTONIO ORBE": "AVANZA", "HECTOR BALDEON": "AVANZA",
+    "GERALDINE WEBER": "CREO", "SUSANA SANTISTEVAN": "CREO",
+    # Prefectura Azuay / Alcaldía Cuenca
+    "PAOLO JOSE CARPIO AREVALO": "ADN", "JUAN CARLOS VEGA": "ADN",
+    "CONSUELO ORELLANA": "MR/PSE/CD", "JUAN CRISTOBAL LLORET": "MR/PSE/CD",
+    "SEBASTIAN CEVALLOS": "UP/ID/FUTURO", "YAKU PEREZ": "UP/ID/FUTURO",
+    "DAVID LOPEZ": "Lista 82", "PABLO WEBSTER": "Lista 100", "PEDRO PALACIOS": "Lista 100",
+    "ANGEL VICENTE CARTUCHE": "MUPP", "DIANA MERA QUITO": "MUPP",
+    "GUSTAVO SANCHEZ": "AVANZA", "LEONARDO MORALES": "AVANZA",
+    "GABRIELA OCHOA": "PSC", "JUAN PABLO RIQUETTI": "PSP",
+    "PAUL CARRASCO": "Lista 62/RENACE", "MARCELO CABRERA PALACIOS": "Lista 82/CREO",
+    # Prefectura Tungurahua / Alcaldía Ambato
+    "ALEJANDRO LARA": "ADN", "LISETTE NARANJO": "ADN", "JAIME ASTUDILLO": "MCAT",
+    "LUIS AMOROSO": "MCAT", "AMABLE CHALUIS": "MUPP/FUTURO", "DIANA CAIZA": "MUPP",
+    "TELMO PUNINA": "PID", "VALERIA SALAZAR": "PID", "DANILO ORTIZ": "CD/PSC/M.S.M.",
+    "JAVIER ALTAMIRANO": "CD/PSC/M.S.M.", "FERNANDO GAVILANES": "CREO",
+    "JUAN CARLOS LOPEZ": "CREO", "DAVID MARTINEZ": "Lista 61", "MARIO ROBAYO": "Lista 61",
+    "LENIN MANOTOA SANTANA": "PSE", "CRISTIAN ZUNIGA": "AVANZA",
+    # Prefectura Manabí / Alcaldía Manta
+    "MARCOS ZAMBRANO": "ADN", "HERNAN SALCEDO": "ADN", "AGUSTIN CASANOVA": "CAMINANTES/PSC",
+    "TITO VELEZ PALMA": "DECIDE", "FRANCISCO BRAVO MACIAS": "PSP/CREO", "SARA SABANDO": "MUPP",
+    "CARLOS INDACOCHEA": "PID", "JAIME ESTRADA BONILLA": "MIPM/NR", "JOSUE SUAREZ": "C62",
+    "BOSCO VERA": "UP/PSE", "MARCIANA VALDIVIESO": "Lista 107",
+    "FERNANDO PICO ARTEAGA": "CD/AVANZA/MIM/SM", "JORGE CEVALLOS MACIAS": "FUTURO/PID",
+}
+
 # Contiendas a seguir aunque todavía no tengan filas en avance.csv
 SEGUIR = [("Prefectura", "Manabí"), ("Alcaldía", "Manta")]
 PARTICIPACION = 0.80  # supuesto general (CNE informó participación superior al 80 %)
@@ -175,7 +218,8 @@ def main():
             n = norm(c["nombre"])
             cerca = difflib.get_close_matches(n, list(mapa), n=1, cutoff=0.8)
             nom = mapa.get(n) or (mapa[cerca[0]] if cerca else c["nombre"].title())
-            partidos.append([dig, terr, nom, sigla(c["organizacion"])])
+            s = SIGLAS_CNE.get(norm(nom)) or SIGLAS_CNE.get(n) or sigla(c["organizacion"])
+            partidos.append([dig, terr, nom, s])
         pct = round(float(reg["actas"]["pct"]), 2)
         if dig == "Alcaldía":
             e = ELECTORES.get(norm(terr))
