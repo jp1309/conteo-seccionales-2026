@@ -1,10 +1,10 @@
 {
- "corte": "2026-11-30T01:35:36-05:00",
+ "corte": "2026-11-30T01:50:35-05:00",
  "contiendas": [
   {
    "dignidad": "Prefectura",
    "territorio": "Azuay",
-   "pct_actas": 94.92,
+   "pct_actas": 95.42,
    "estimado": false,
    "imagen": "graficos/prefectura_azuay.png",
    "candidatos": [
@@ -16,22 +16,22 @@
     {
      "nombre": "Consuelo Orellana",
      "sigla": "LPM",
-     "pct": 25.28
+     "pct": 25.26
     },
     {
      "nombre": "David López",
      "sigla": "IGU",
-     "pct": 16.38
+     "pct": 16.4
     },
     {
      "nombre": "Sebastián Cevallos",
      "sigla": "UPA",
-     "pct": 16.21
+     "pct": 16.18
     },
     {
      "nombre": "Ángel Vicente Cartuche",
      "sigla": "PAK",
-     "pct": 6.25
+     "pct": 6.26
     },
     {
      "nombre": "Gustavo Sánchez",
@@ -46,31 +46,31 @@
     {
      "nombre": "Gabriela Ochoa",
      "sigla": "PSC",
-     "pct": 1.24
+     "pct": 1.25
     }
    ]
   },
   {
    "dignidad": "Prefectura",
    "territorio": "Guayas",
-   "pct_actas": 83.73,
+   "pct_actas": 83.89,
    "estimado": false,
    "imagen": "graficos/prefectura_guayas.png",
    "candidatos": [
     {
      "nombre": "Andrés Guschmer",
      "sigla": "ADN",
-     "pct": 39.54
+     "pct": 39.57
     },
     {
      "nombre": "Sofía Espín",
      "sigla": "PSE",
-     "pct": 31.45
+     "pct": 31.42
     },
     {
      "nombre": "Juan Carlos González",
      "sigla": "PSC",
-     "pct": 14.7
+     "pct": 14.69
     },
     {
      "nombre": "César Pérez",
@@ -102,19 +102,19 @@
   {
    "dignidad": "Prefectura",
    "territorio": "Manabí",
-   "pct_actas": 85.31,
+   "pct_actas": 85.41,
    "estimado": false,
    "imagen": "graficos/prefectura_manabi.png",
    "candidatos": [
     {
      "nombre": "Marcos Zambrano",
      "sigla": "ADN",
-     "pct": 42.21
+     "pct": 42.2
     },
     {
      "nombre": "Agustín Casanova",
      "sigla": "UPP",
-     "pct": 40.83
+     "pct": 40.86
     },
     {
      "nombre": "Francisco Bravo",
@@ -134,14 +134,14 @@
     {
      "nombre": "Carlos Indacochea",
      "sigla": "PID",
-     "pct": 2.68
+     "pct": 2.67
     }
    ]
   },
   {
    "dignidad": "Prefectura",
    "territorio": "Pichincha",
-   "pct_actas": 91.73,
+   "pct_actas": 91.81,
    "estimado": false,
    "imagen": "graficos/prefectura_pichincha.png",
    "candidatos": [
@@ -173,7 +173,7 @@
     {
      "nombre": "Jorge Pinto",
      "sigla": "PSP",
-     "pct": 5.63
+     "pct": 5.62
     },
     {
      "nombre": "Mishelle Calvache",
@@ -298,24 +298,24 @@
   {
    "dignidad": "Alcaldía",
    "territorio": "Cuenca",
-   "pct_actas": 96.35,
+   "pct_actas": 96.48,
    "estimado": true,
    "imagen": "graficos/alcaldia_cuenca.png",
    "candidatos": [
     {
      "nombre": "Juan Cristóbal Lloret",
      "sigla": "LPM",
-     "pct": 39.8
+     "pct": 39.79
     },
     {
      "nombre": "Juan Carlos Vega",
      "sigla": "ADN",
-     "pct": 20.81
+     "pct": 20.83
     },
     {
      "nombre": "Yaku Pérez",
      "sigla": "UPA",
-     "pct": 16.97
+     "pct": 16.95
     },
     {
      "nombre": "Marcelo Cabrera",
@@ -352,7 +352,7 @@
   {
    "dignidad": "Alcaldía",
    "territorio": "Guayaquil",
-   "pct_actas": 88.9,
+   "pct_actas": 88.93,
    "estimado": true,
    "imagen": "graficos/alcaldia_guayaquil.png",
    "candidatos": [
@@ -445,7 +445,7 @@
   {
    "dignidad": "Alcaldía",
    "territorio": "Quito",
-   "pct_actas": 96.34,
+   "pct_actas": 96.37,
    "estimado": true,
    "imagen": "graficos/alcaldia_quito.png",
    "candidatos": [
