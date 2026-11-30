@@ -1,5 +1,5 @@
 {
- "corte": "2026-11-30T08:45:45-05:00",
+ "corte": "2026-11-30T10:10:47-05:00",
  "contiendas": [
   {
    "dignidad": "Prefectura",
@@ -141,14 +141,14 @@
   {
    "dignidad": "Prefectura",
    "territorio": "Pichincha",
-   "pct_actas": 92.9,
+   "pct_actas": 93.02,
    "estimado": false,
    "imagen": "graficos/prefectura_pichincha.png",
    "candidatos": [
     {
      "nombre": "Alexandro Tonello",
      "sigla": "ACI",
-     "pct": 35.17
+     "pct": 35.16
     },
     {
      "nombre": "Giovanna Ubidia",
@@ -445,14 +445,14 @@
   {
    "dignidad": "Alcaldía",
    "territorio": "Quito",
-   "pct_actas": 97.35,
+   "pct_actas": 97.37,
    "estimado": true,
    "imagen": "graficos/alcaldia_quito.png",
    "candidatos": [
     {
      "nombre": "Pabel Muñoz",
      "sigla": "ACI",
-     "pct": 39.87
+     "pct": 39.88
     },
     {
      "nombre": "Harold Burbano",
@@ -497,7 +497,7 @@
     {
      "nombre": "César Díaz",
      "sigla": "PID",
-     "pct": 0.72
+     "pct": 0.73
     }
    ]
   }
