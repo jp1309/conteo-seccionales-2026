@@ -1,5 +1,5 @@
 {
- "corte": "2026-11-30T12:20:49-05:00",
+ "corte": "2026-11-30T13:20:53-05:00",
  "contiendas": [
   {
    "dignidad": "Prefectura",
@@ -141,7 +141,7 @@
   {
    "dignidad": "Prefectura",
    "territorio": "Pichincha",
-   "pct_actas": 93.18,
+   "pct_actas": 93.24,
    "estimado": false,
    "imagen": "graficos/prefectura_pichincha.png",
    "candidatos": [
@@ -158,7 +158,7 @@
     {
      "nombre": "Guillermo Churuchumbi",
      "sigla": "MUPP",
-     "pct": 9.75
+     "pct": 9.76
     },
     {
      "nombre": "Carla Cevallos",
@@ -445,7 +445,7 @@
   {
    "dignidad": "Alcaldía",
    "territorio": "Quito",
-   "pct_actas": 99.69,
+   "pct_actas": 99.75,
    "estimado": true,
    "imagen": "graficos/alcaldia_quito.png",
    "candidatos": [
