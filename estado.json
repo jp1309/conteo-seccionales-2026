@@ -1,5 +1,5 @@
 {
- "corte": "2026-11-30T05:20:44-05:00",
+ "corte": "2026-11-30T05:35:43-05:00",
  "contiendas": [
   {
    "dignidad": "Prefectura",
@@ -53,19 +53,19 @@
   {
    "dignidad": "Prefectura",
    "territorio": "Guayas",
-   "pct_actas": 89.29,
+   "pct_actas": 89.42,
    "estimado": false,
    "imagen": "graficos/prefectura_guayas.png",
    "candidatos": [
     {
      "nombre": "Andrés Guschmer",
      "sigla": "ADN",
-     "pct": 39.66
+     "pct": 39.69
     },
     {
      "nombre": "Sofía Espín",
      "sigla": "PSE",
-     "pct": 31.26
+     "pct": 31.24
     },
     {
      "nombre": "Juan Carlos González",
@@ -141,7 +141,7 @@
   {
    "dignidad": "Prefectura",
    "territorio": "Pichincha",
-   "pct_actas": 92.88,
+   "pct_actas": 92.89,
    "estimado": false,
    "imagen": "graficos/prefectura_pichincha.png",
    "candidatos": [
