@@ -1,47 +1,47 @@
 {
- "corte": "2026-11-30T00:50:32-05:00",
+ "corte": "2026-11-30T01:05:30-05:00",
  "contiendas": [
   {
    "dignidad": "Prefectura",
    "territorio": "Azuay",
-   "pct_actas": 92.32,
+   "pct_actas": 93.59,
    "estimado": false,
    "imagen": "graficos/prefectura_azuay.png",
    "candidatos": [
     {
      "nombre": "Paolo José Carpio",
      "sigla": "ADN",
-     "pct": 27.5
+     "pct": 27.47
     },
     {
      "nombre": "Consuelo Orellana",
      "sigla": "LPM",
-     "pct": 25.38
-    },
-    {
-     "nombre": "Sebastián Cevallos",
-     "sigla": "UPA",
-     "pct": 16.28
+     "pct": 25.34
     },
     {
      "nombre": "David López",
      "sigla": "IGU",
-     "pct": 16.24
+     "pct": 16.28
+    },
+    {
+     "nombre": "Sebastián Cevallos",
+     "sigla": "UPA",
+     "pct": 16.27
     },
     {
      "nombre": "Ángel Vicente Cartuche",
      "sigla": "PAK",
-     "pct": 6.24
+     "pct": 6.23
     },
     {
      "nombre": "Gustavo Sánchez",
      "sigla": "AVA",
-     "pct": 3.57
+     "pct": 3.64
     },
     {
      "nombre": "Pablo Webster",
      "sigla": "MNG",
-     "pct": 3.55
+     "pct": 3.53
     },
     {
      "nombre": "Gabriela Ochoa",
@@ -53,19 +53,19 @@
   {
    "dignidad": "Prefectura",
    "territorio": "Guayas",
-   "pct_actas": 82.89,
+   "pct_actas": 83.39,
    "estimado": false,
    "imagen": "graficos/prefectura_guayas.png",
    "candidatos": [
     {
      "nombre": "Andrés Guschmer",
      "sigla": "ADN",
-     "pct": 39.49
+     "pct": 39.53
     },
     {
      "nombre": "Sofía Espín",
      "sigla": "PSE",
-     "pct": 31.49
+     "pct": 31.46
     },
     {
      "nombre": "Juan Carlos González",
@@ -102,29 +102,29 @@
   {
    "dignidad": "Prefectura",
    "territorio": "Manabí",
-   "pct_actas": 84.47,
+   "pct_actas": 84.96,
    "estimado": false,
    "imagen": "graficos/prefectura_manabi.png",
    "candidatos": [
     {
      "nombre": "Marcos Zambrano",
      "sigla": "ADN",
-     "pct": 42.24
+     "pct": 42.19
     },
     {
      "nombre": "Agustín Casanova",
      "sigla": "UPP",
-     "pct": 40.75
+     "pct": 40.84
     },
     {
      "nombre": "Francisco Bravo",
      "sigla": "ABC",
-     "pct": 5.12
+     "pct": 5.11
     },
     {
      "nombre": "Tito Vélez",
      "sigla": "DEC",
-     "pct": 5.11
+     "pct": 5.1
     },
     {
      "nombre": "Sara Sabando",
@@ -134,21 +134,21 @@
     {
      "nombre": "Carlos Indacochea",
      "sigla": "PID",
-     "pct": 2.69
+     "pct": 2.68
     }
    ]
   },
   {
    "dignidad": "Prefectura",
    "territorio": "Pichincha",
-   "pct_actas": 89.19,
+   "pct_actas": 90.62,
    "estimado": false,
    "imagen": "graficos/prefectura_pichincha.png",
    "candidatos": [
     {
      "nombre": "Alexandro Tonello",
      "sigla": "ACI",
-     "pct": 35.27
+     "pct": 35.23
     },
     {
      "nombre": "Giovanna Ubidia",
@@ -158,17 +158,17 @@
     {
      "nombre": "Guillermo Churuchumbi",
      "sigla": "PAK",
-     "pct": 9.83
+     "pct": 9.82
     },
     {
      "nombre": "Carla Cevallos",
      "sigla": "AVA",
-     "pct": 7.4
+     "pct": 7.44
     },
     {
      "nombre": "Juan Zapata",
      "sigla": "IMP",
-     "pct": 5.68
+     "pct": 5.72
     },
     {
      "nombre": "Jorge Pinto",
@@ -183,12 +183,12 @@
     {
      "nombre": "Gema Ormaza",
      "sigla": "PSC",
-     "pct": 1.69
+     "pct": 1.68
     },
     {
      "nombre": "Alonso Moreno",
      "sigla": "PID",
-     "pct": 1.27
+     "pct": 1.28
     },
     {
      "nombre": "Wilmer Morales",
@@ -200,34 +200,34 @@
   {
    "dignidad": "Prefectura",
    "territorio": "Tungurahua",
-   "pct_actas": 93.18,
+   "pct_actas": 94.4,
    "estimado": false,
    "imagen": "graficos/prefectura_tungurahua.png",
    "candidatos": [
     {
      "nombre": "Alejandro Lara",
      "sigla": "ADN",
-     "pct": 32.92
+     "pct": 32.86
     },
     {
      "nombre": "Jaime Astudillo",
      "sigla": "MCA",
-     "pct": 22.37
+     "pct": 22.3
     },
     {
      "nombre": "Amable Chaluis",
      "sigla": "UPF",
-     "pct": 18.01
+     "pct": 18.08
     },
     {
      "nombre": "Telmo Punina",
      "sigla": "PID",
-     "pct": 9.93
+     "pct": 9.97
     },
     {
      "nombre": "Danilo Ortiz",
      "sigla": "FDS",
-     "pct": 8.57
+     "pct": 8.6
     },
     {
      "nombre": "Fernando Gavilanes",
@@ -237,7 +237,7 @@
     {
      "nombre": "David Martínez",
      "sigla": "MTC",
-     "pct": 3.03
+     "pct": 3.02
     },
     {
      "nombre": "Lenin Manotoa",
@@ -298,24 +298,24 @@
   {
    "dignidad": "Alcaldía",
    "territorio": "Cuenca",
-   "pct_actas": 95.55,
+   "pct_actas": 95.71,
    "estimado": true,
    "imagen": "graficos/alcaldia_cuenca.png",
    "candidatos": [
     {
      "nombre": "Juan Cristóbal Lloret",
      "sigla": "LPM",
-     "pct": 39.82
+     "pct": 39.81
     },
     {
      "nombre": "Juan Carlos Vega",
      "sigla": "ADN",
-     "pct": 20.76
+     "pct": 20.78
     },
     {
      "nombre": "Yaku Pérez",
      "sigla": "UPA",
-     "pct": 17.01
+     "pct": 17.0
     },
     {
      "nombre": "Marcelo Cabrera",
@@ -325,7 +325,7 @@
     {
      "nombre": "Paúl Carrasco",
      "sigla": "CCV",
-     "pct": 6.29
+     "pct": 6.28
     },
     {
      "nombre": "Pedro Palacios",
@@ -352,19 +352,19 @@
   {
    "dignidad": "Alcaldía",
    "territorio": "Guayaquil",
-   "pct_actas": 88.16,
+   "pct_actas": 88.44,
    "estimado": true,
    "imagen": "graficos/alcaldia_guayaquil.png",
    "candidatos": [
     {
      "nombre": "Cynthia Viteri",
      "sigla": "ADN",
-     "pct": 36.35
+     "pct": 36.37
     },
     {
      "nombre": "Fiorella Icaza",
      "sigla": "PSE",
-     "pct": 35.96
+     "pct": 35.93
     },
     {
      "nombre": "Andrés Roche",
@@ -445,39 +445,39 @@
   {
    "dignidad": "Alcaldía",
    "territorio": "Quito",
-   "pct_actas": 93.49,
+   "pct_actas": 95.39,
    "estimado": true,
    "imagen": "graficos/alcaldia_quito.png",
    "candidatos": [
     {
      "nombre": "Pabel Muñoz",
      "sigla": "ACI",
-     "pct": 39.95
+     "pct": 39.93
     },
     {
      "nombre": "Harold Burbano",
      "sigla": "ADN",
-     "pct": 21.09
+     "pct": 21.08
     },
     {
      "nombre": "Jorge Yunda",
      "sigla": "AVA",
-     "pct": 11.74
+     "pct": 11.75
     },
     {
      "nombre": "Bernardo Jijón",
      "sigla": "PSP",
-     "pct": 11.43
+     "pct": 11.42
     },
     {
      "nombre": "Wilson Merino",
      "sigla": "IMP",
-     "pct": 4.85
+     "pct": 4.88
     },
     {
      "nombre": "Galo Almeida",
      "sigla": "MCD",
-     "pct": 4.65
+     "pct": 4.66
     },
     {
      "nombre": "Carla Larrea",
@@ -497,7 +497,7 @@
     {
      "nombre": "César Díaz",
      "sigla": "PID",
-     "pct": 0.72
+     "pct": 0.73
     }
    ]
   }
