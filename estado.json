@@ -1,5 +1,5 @@
 {
- "corte": "2026-11-30T04:20:53-05:00",
+ "corte": "2026-11-30T04:35:51-05:00",
  "contiendas": [
   {
    "dignidad": "Prefectura",
@@ -53,14 +53,14 @@
   {
    "dignidad": "Prefectura",
    "territorio": "Guayas",
-   "pct_actas": 88.94,
+   "pct_actas": 89.0,
    "estimado": false,
    "imagen": "graficos/prefectura_guayas.png",
    "candidatos": [
     {
      "nombre": "Andrés Guschmer",
      "sigla": "ADN",
-     "pct": 39.63
+     "pct": 39.64
     },
     {
      "nombre": "Sofía Espín",
@@ -352,19 +352,19 @@
   {
    "dignidad": "Alcaldía",
    "territorio": "Guayaquil",
-   "pct_actas": 92.9,
+   "pct_actas": 93.15,
    "estimado": true,
    "imagen": "graficos/alcaldia_guayaquil.png",
    "candidatos": [
     {
      "nombre": "Cynthia Viteri",
      "sigla": "ADN",
-     "pct": 36.31
+     "pct": 36.3
     },
     {
      "nombre": "Fiorella Icaza",
      "sigla": "PSE",
-     "pct": 35.97
+     "pct": 35.96
     },
     {
      "nombre": "Andrés Roche",
